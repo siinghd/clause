@@ -1,0 +1,13 @@
+{
+  "name": "clause",
+  "version": "1.0.0",
+  "description": "AI-powered legal document analyzer",
+  "type": "module",
+  "scripts": {
+    "start": "bun run src/index.ts",
+    "dev": "bun --watch run src/index.ts"
+  },
+  "dependencies": {
+    "hono": "^4.7.0"
+  }
+}
